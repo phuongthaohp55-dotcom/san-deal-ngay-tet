@@ -21,16 +21,20 @@ body{margin:0;font-family:"Be Vietnam Pro",-apple-system,"Segoe UI",Roboto,Arial
 .navcats{display:flex;gap:4px;flex-wrap:wrap;padding:8px 0 10px}
 .navcat{background:none;border:0;color:#ffe9d6;font-size:13.5px;cursor:pointer;padding:7px 10px;border-radius:999px;font-family:inherit;min-height:36px}
 .navcat:hover,.navcat.active{background:rgba(255,255,255,.18);color:#fff;font-weight:700}
-.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(1000px 560px at 88% -12%,rgba(255,176,32,.55) 0%,transparent 55%),radial-gradient(760px 520px at -12% 112%,rgba(255,92,120,.38) 0%,transparent 55%),radial-gradient(620px 420px at 46% 118%,rgba(255,198,26,.30) 0%,transparent 60%),linear-gradient(155deg,#6d0a10 0%,#9c1418 42%,#7d1216 68%,#4a090c 100%)}
-.hero:before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(circle at 10% 18%,rgba(255,183,197,.22) 0 30px,transparent 31px),radial-gradient(circle at 28% 82%,rgba(255,183,197,.15) 0 38px,transparent 39px),radial-gradient(circle at 60% 10%,rgba(255,205,90,.24) 0 22px,transparent 23px),radial-gradient(circle at 93% 62%,rgba(255,205,90,.20) 0 34px,transparent 35px),radial-gradient(circle at 76% 90%,rgba(255,183,197,.17) 0 26px,transparent 27px),radial-gradient(circle at 44% 38%,rgba(255,205,90,.12) 0 18px,transparent 19px)}
-.hero:after{content:"";position:absolute;inset:12px;border:1.5px solid rgba(255,198,26,.45);border-radius:22px;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(255,240,200,.14),inset 0 0 60px rgba(255,170,0,.10)}
-.flower{position:absolute;pointer-events:none;opacity:.5;filter:drop-shadow(0 0 14px rgba(255,190,60,.35))}
-.flower.f1{width:150px;left:-34px;top:6%;opacity:.42;transform:rotate(-14deg)}
-.flower.f2{width:96px;left:34%;top:-30px;opacity:.34;transform:rotate(18deg)}
-.flower.f3{width:190px;right:-52px;bottom:-46px;opacity:.40;transform:rotate(12deg)}
-.flower.f4{width:78px;right:29%;bottom:4%;opacity:.30;transform:rotate(-20deg)}
-.flower.f5{width:64px;left:6%;bottom:9%;opacity:.32;transform:rotate(24deg)}
-.flower.f6{width:110px;right:8%;top:2%;opacity:.26;transform:rotate(-8deg)}
+.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(900px 520px at 92% -18%,rgba(255,150,40,.34) 0%,transparent 55%),radial-gradient(820px 560px at -14% 116%,rgba(190,30,60,.42) 0%,transparent 58%),radial-gradient(640px 440px at 48% 122%,rgba(255,170,30,.20) 0%,transparent 62%),linear-gradient(160deg,#4d060d 0%,#6d0a12 38%,#590811 66%,#38040a 100%)}
+.hero:before{content:"";position:absolute;inset:-40px;pointer-events:none;filter:blur(7px);background-image:radial-gradient(circle at 6% 22%,rgba(255,190,205,.34) 0 34px,transparent 62px),radial-gradient(circle at 18% 78%,rgba(255,205,95,.30) 0 26px,transparent 52px),radial-gradient(circle at 33% 12%,rgba(255,215,130,.26) 0 18px,transparent 40px),radial-gradient(circle at 46% 88%,rgba(255,170,195,.24) 0 30px,transparent 58px),radial-gradient(circle at 58% 26%,rgba(255,205,95,.22) 0 15px,transparent 34px),radial-gradient(circle at 71% 72%,rgba(255,190,205,.26) 0 24px,transparent 50px),radial-gradient(circle at 84% 16%,rgba(255,220,150,.34) 0 30px,transparent 60px),radial-gradient(circle at 94% 58%,rgba(255,205,95,.30) 0 36px,transparent 66px),radial-gradient(circle at 90% 92%,rgba(255,170,195,.24) 0 22px,transparent 46px),radial-gradient(circle at 26% 46%,rgba(255,225,170,.16) 0 12px,transparent 28px),radial-gradient(circle at 64% 48%,rgba(255,225,170,.15) 0 11px,transparent 26px),radial-gradient(circle at 40% 62%,rgba(255,205,95,.16) 0 14px,transparent 30px)}
+.hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 90% at 50% 40%,transparent 55%,rgba(30,0,4,.42) 100%)}
+.flower{position:absolute;pointer-events:none;filter:blur(5px) saturate(1.1)}
+.flower.f1{width:230px;left:-70px;top:2%;opacity:.20;filter:blur(7px);transform:rotate(-14deg)}
+.flower.f2{width:150px;left:30%;top:-56px;opacity:.16;filter:blur(6px);transform:rotate(18deg)}
+.flower.f3{width:280px;right:-86px;bottom:-80px;opacity:.20;filter:blur(8px);transform:rotate(12deg)}
+.flower.f4{width:120px;right:27%;bottom:-24px;opacity:.15;filter:blur(5px);transform:rotate(-20deg)}
+.flower.f5{width:104px;left:4%;bottom:4%;opacity:.17;filter:blur(5px);transform:rotate(24deg)}
+.flower.f6{width:170px;right:6%;top:-44px;opacity:.15;filter:blur(7px);transform:rotate(-8deg)}
+.flower.f7{width:92px;left:44%;top:56%;opacity:.13;filter:blur(4px);transform:rotate(30deg)}
+.flower.f8{width:130px;left:16%;top:38%;opacity:.12;filter:blur(9px);transform:rotate(-26deg)}
+.flower.f9{width:86px;right:42%;top:6%;opacity:.14;filter:blur(4px);transform:rotate(10deg)}
+.flower.f10{width:150px;right:16%;bottom:22%;opacity:.12;filter:blur(10px);transform:rotate(-16deg)}
 .petal{position:absolute;top:-24px;width:15px;height:19px;pointer-events:none;opacity:0;border-radius:80% 4px 80% 4px;animation:petalfall linear infinite}
 .petal.pink{background:linear-gradient(135deg,#ffd3de,#ff8fab)}
 .petal.gold{background:linear-gradient(135deg,#ffe89a,#ffc61a)}
@@ -40,7 +44,7 @@ body{margin:0;font-family:"Be Vietnam Pro",-apple-system,"Segoe UI",Roboto,Arial
 .pt4{left:66%;animation-duration:15s;animation-delay:1.5s;width:12px;height:15px}
 .pt5{left:82%;animation-duration:10.5s;animation-delay:4.5s}
 .pt6{left:93%;animation-duration:13.5s;animation-delay:8s;width:11px;height:14px}
-@keyframes petalfall{0%{transform:translate3d(0,-30px,0) rotate(0deg);opacity:0}8%{opacity:.85}50%{transform:translate3d(26px,300px,0) rotate(190deg);opacity:.75}92%{opacity:.55}100%{transform:translate3d(-14px,620px,0) rotate(360deg);opacity:0}}
+@keyframes petalfall{0%{transform:translate3d(0,-30px,0) rotate(0deg);opacity:0}8%{opacity:.5}50%{transform:translate3d(26px,300px,0) rotate(190deg);opacity:.45}92%{opacity:.55}100%{transform:translate3d(-14px,620px,0) rotate(360deg);opacity:0}}
 .spark{position:absolute;pointer-events:none;background:radial-gradient(circle,#fff8dc 0%,#ffd968 55%,transparent 72%);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);animation:twinkle ease-in-out infinite}
 .sp1{width:22px;height:22px;left:16%;top:14%;animation-duration:2.6s}
 .sp2{width:15px;height:15px;left:41%;top:64%;animation-duration:3.4s;animation-delay:.8s}
@@ -48,8 +52,8 @@ body{margin:0;font-family:"Be Vietnam Pro",-apple-system,"Segoe UI",Roboto,Arial
 .sp4{width:14px;height:14px;right:38%;top:9%;animation-duration:2.8s;animation-delay:.4s}
 .sp5{width:18px;height:18px;left:56%;bottom:12%;animation-duration:3.8s;animation-delay:2s}
 .sp6{width:13px;height:13px;left:4%;top:52%;animation-duration:3.1s;animation-delay:1.1s}
-@keyframes twinkle{0%,100%{transform:scale(.55) rotate(0deg);opacity:.25}50%{transform:scale(1.15) rotate(45deg);opacity:1}}
-.lantern{position:absolute;top:-14px;width:46px;height:58px;border-radius:50%;background:radial-gradient(ellipse at 50% 35%,#ffe89a,#f59e0b 62%,#c2410c);box-shadow:0 0 42px rgba(245,158,11,.65);opacity:.94;transform-origin:50% -30px;animation:sway 5.5s ease-in-out infinite}
+@keyframes twinkle{0%,100%{transform:scale(.55) rotate(0deg);opacity:.14}50%{transform:scale(1.05) rotate(45deg);opacity:.65}}
+.lantern{position:absolute;top:-16px;width:52px;height:64px;border-radius:50%;background:radial-gradient(ellipse at 50% 34%,#ffedb0,#f7a91c 58%,#c2410c);box-shadow:0 0 54px rgba(245,158,11,.75);opacity:.88;filter:blur(1.2px);transform-origin:50% -34px;animation:sway 6.5s ease-in-out infinite}
 .lantern:before{content:"";position:absolute;left:50%;top:-34px;width:2px;height:34px;background:linear-gradient(transparent,#fbbf24);transform:translateX(-50%)}
 .lantern:after{content:"";position:absolute;left:50%;top:100%;width:2px;height:46px;background:linear-gradient(#fbbf24,transparent);transform:translateX(-50%)}
 .l1{right:5%} .l2{right:15%;width:33px;height:43px;top:-8px;opacity:.78;animation-delay:1.2s} .l3{left:2.5%;width:31px;height:41px;opacity:.66;animation-delay:2.1s}
@@ -66,8 +70,9 @@ h1 .gold{display:block;background:linear-gradient(180deg,#fff3c4 0%,#ffd23e 45%,
 .stats{display:flex;gap:26px;margin-top:34px;flex-wrap:wrap}
 .stats div b{font-family:"Playfair Display",serif;font-size:31px;color:#ffc61a;display:block;line-height:1.1;text-shadow:0 2px 12px rgba(245,158,11,.4)}
 .stats div span{font-size:13px;color:#ffdcc4}
-.hgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.hcard{position:relative;border-radius:16px;overflow:hidden;display:block;aspect-ratio:.94;background:#fff;text-decoration:none;border:2px solid rgba(255,198,26,.55);box-shadow:0 12px 30px rgba(0,0,0,.38),0 0 22px rgba(255,183,32,.18);transition:transform .18s,box-shadow .18s}
+.hgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.hcard{position:relative;border-radius:14px;overflow:hidden;display:block;background:#fff;text-decoration:none;border:1.5px solid rgba(255,225,170,.65);box-shadow:0 14px 34px rgba(0,0,0,.45),0 0 26px rgba(255,170,40,.16);transition:transform .18s,box-shadow .18s;grid-column:span 2;aspect-ratio:.96}
+.hcard.big{grid-column:span 3;aspect-ratio:1.28}
 .hcard:hover{transform:translateY(-4px) scale(1.015);box-shadow:0 18px 38px rgba(0,0,0,.42),0 0 34px rgba(255,198,26,.45)}
 .hcard img{width:100%;height:100%;object-fit:cover;display:block}
 .hcard .hinfo{position:absolute;left:0;right:0;bottom:0;padding:26px 10px 9px;background:linear-gradient(transparent,rgba(64,6,0,.86) 62%)}
@@ -103,9 +108,9 @@ footer b{color:#6b3410}
 @media(min-width:700px){.grid{grid-template-columns:repeat(4,1fr);gap:14px}}
 @media(min-width:1024px){.grid{grid-template-columns:repeat(5,1fr)}}
 @media(max-width:860px){
- .heroin{grid-template-columns:1fr;padding:34px 22px 36px;gap:26px} .hero:after{inset:8px;border-radius:16px} .hgrid{grid-template-columns:repeat(2,1fr)} .hcard{aspect-ratio:1} .flower.f1{width:104px} .flower.f3{width:130px} .flower.f6{display:none}
+ .heroin{grid-template-columns:1fr;padding:34px 22px 36px;gap:26px} .hero:after{inset:8px;border-radius:16px} .hgrid{gap:9px} .hcard{aspect-ratio:.92} .hcard.big{aspect-ratio:1.22} .hcard .hname{font-size:10.5px} .hcard .hprice{font-size:10.5px;padding:2px 7px} .hcard .htag{display:none} .flower.f1{width:150px} .flower.f3{width:180px} .flower.f6,.flower.f8,.flower.f10{display:none}
  .toprow{flex-wrap:wrap;gap:10px} .search{order:3;flex-basis:100%} .hotlink{margin-left:auto}
- .brand b{font-size:21px} .hgrid{gap:10px}
+ .brand b{font-size:20px} .brand small{font-size:9px;letter-spacing:.3px} .search button{padding:0 14px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important} .petal{display:none}}
 </style></head><body>
@@ -121,7 +126,7 @@ footer b{color:#6b3410}
 <symbol id="hoa-mai" viewBox="0 0 100 100"><g fill="#ffc61a"><ellipse cx="50" cy="26" rx="15" ry="22"/><ellipse cx="50" cy="26" rx="15" ry="22" transform="rotate(72 50 50)"/><ellipse cx="50" cy="26" rx="15" ry="22" transform="rotate(144 50 50)"/><ellipse cx="50" cy="26" rx="15" ry="22" transform="rotate(216 50 50)"/><ellipse cx="50" cy="26" rx="15" ry="22" transform="rotate(288 50 50)"/></g><circle cx="50" cy="50" r="10" fill="#f59e0b"/><g fill="#fff3c4"><circle cx="44" cy="46" r="2.4"/><circle cx="52" cy="43" r="2.4"/><circle cx="57" cy="50" r="2.4"/><circle cx="50" cy="56" r="2.4"/><circle cx="43" cy="54" r="2.4"/></g></symbol>
 <symbol id="hoa-dao" viewBox="0 0 100 100"><g fill="#ffb7c5"><ellipse cx="50" cy="26" rx="15" ry="22"/><ellipse cx="50" cy="26" rx="15" ry="22" transform="rotate(72 50 50)"/><ellipse cx="50" cy="26" rx="15" ry="22" transform="rotate(144 50 50)"/><ellipse cx="50" cy="26" rx="15" ry="22" transform="rotate(216 50 50)"/><ellipse cx="50" cy="26" rx="15" ry="22" transform="rotate(288 50 50)"/></g><circle cx="50" cy="50" r="9" fill="#ff5c7a"/><g fill="#ffe3ea"><circle cx="45" cy="46" r="2.2"/><circle cx="53" cy="44" r="2.2"/><circle cx="56" cy="52" r="2.2"/><circle cx="48" cy="56" r="2.2"/></g></symbol>
 </defs></svg>
-<svg class="flower f1" aria-hidden="true"><use href="#hoa-dao"/></svg><svg class="flower f2" aria-hidden="true"><use href="#hoa-mai"/></svg><svg class="flower f3" aria-hidden="true"><use href="#hoa-mai"/></svg><svg class="flower f4" aria-hidden="true"><use href="#hoa-dao"/></svg><svg class="flower f5" aria-hidden="true"><use href="#hoa-mai"/></svg><svg class="flower f6" aria-hidden="true"><use href="#hoa-dao"/></svg>
+<svg class="flower f1" aria-hidden="true"><use href="#hoa-dao"/></svg><svg class="flower f2" aria-hidden="true"><use href="#hoa-mai"/></svg><svg class="flower f3" aria-hidden="true"><use href="#hoa-mai"/></svg><svg class="flower f4" aria-hidden="true"><use href="#hoa-dao"/></svg><svg class="flower f5" aria-hidden="true"><use href="#hoa-mai"/></svg><svg class="flower f6" aria-hidden="true"><use href="#hoa-dao"/></svg><svg class="flower f7" aria-hidden="true"><use href="#hoa-mai"/></svg><svg class="flower f8" aria-hidden="true"><use href="#hoa-dao"/></svg><svg class="flower f9" aria-hidden="true"><use href="#hoa-dao"/></svg><svg class="flower f10" aria-hidden="true"><use href="#hoa-mai"/></svg>
 <span class="petal pink pt1"></span><span class="petal gold pt2"></span><span class="petal pink pt3"></span><span class="petal gold pt4"></span><span class="petal pink pt5"></span><span class="petal gold pt6"></span>
 <span class="spark sp1"></span><span class="spark sp2"></span><span class="spark sp3"></span><span class="spark sp4"></span><span class="spark sp5"></span><span class="spark sp6"></span>
  <div class="heroin">
@@ -133,7 +138,7 @@ footer b{color:#6b3410}
    <div class="cta"><button class="btn1" id="shopnow">Mua sắm ngay ↓</button><button class="btn2" id="hotbtn">Xem món bán chạy nhất</button></div>
    <div class="stats"><div><b>167</b><span>sản phẩm tuyển chọn</span></div><div><b>7</b><span>danh mục sắm Tết</span></div><div><b>15/12</b><span>ngày kiểm tra giá</span></div></div>
   </div>
-  <div class="hgrid"><a class="hcard" href="https://s.shopee.vn/1Li7W631ri" target="_blank" rel="noopener"><img src="https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mw2eai7nk9hs30" alt="Đèn lồng cầu điện xoay 360 chữ nổi"><span class="htag">Rực rỡ đón Tết</span><span class="hinfo"><span class="hname">Đèn lồng cầu điện xoay 360 chữ nổi</span><span class="hprice">₫195.000</span></span></a><a class="hcard" href="https://s.shopee.vn/3B9lh0AaC5" target="_blank" rel="noopener"><img src="https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mvpi3as9mih4c8" alt="Hộp quà Tết Kinh Đô Lộc Vinh Hoa"><span class="htag">Quà biếu sang</span><span class="hinfo"><span class="hname">Hộp quà Tết Kinh Đô Lộc Vinh Hoa</span><span class="hprice">₫205.000</span></span></a><a class="hcard" href="https://s.shopee.vn/3g62INu98C" target="_blank" rel="noopener"><img src="https://down-vn.img.susercontent.com/file/vn-11134201-81ztc-mw1kn5a8aj9t6b" alt="Set tự làm cây mai/đào kẽm nhung"><span class="htag">Tự tay trang trí</span><span class="hinfo"><span class="hname">Set tự làm cây mai/đào kẽm nhung</span><span class="hprice">₫189.000</span></span></a><a class="hcard" href="https://s.shopee.vn/20xl9aEiAm" target="_blank" rel="noopener"><img src="https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lu3cag0hun0x65" alt="Vòng tay trầm hương Liên Mộc Hương"><span class="htag">Phật pháp</span><span class="hinfo"><span class="hname">Vòng tay trầm hương Liên Mộc Hương</span><span class="hprice">₫219.000 – ₫350.000</span></span></a><a class="hcard" href="https://s.shopee.vn/7pvY7wqtnu" target="_blank" rel="noopener"><img src="https://down-vn.img.susercontent.com/file/sg-11134253-824gu-meisksy93zlu14" alt="Bánh đậu xanh Hòa An hộp 1kg"><span class="htag">Bán chạy</span><span class="hinfo"><span class="hname">Bánh đậu xanh Hòa An hộp 1kg</span><span class="hprice">₫200.000</span></span></a><a class="hcard" href="https://s.shopee.vn/2LabYCDRUs" target="_blank" rel="noopener"><img src="https://cf.shopee.vn/file/39b2577e4deab3e882470ed1f8a7087c" alt="Cặp đèn thờ hoa sen LED vàng 20cm"><span class="htag">Trang nghiêm</span><span class="hinfo"><span class="hname">Cặp đèn thờ hoa sen LED vàng 20cm</span><span class="hprice">₫465.000/cặp</span></span></a></div>
+  <div class="hgrid"><a class="hcard" href="https://s.shopee.vn/3B9lh0AaC5" target="_blank" rel="noopener"><img src="https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mvpi3as9mih4c8" alt="Hộp quà Tết Kinh Đô Lộc Vinh Hoa"><span class="htag">Quà biếu sang</span><span class="hinfo"><span class="hname">Hộp quà Tết Kinh Đô Lộc Vinh Hoa</span><span class="hprice">₫205.000</span></span></a><a class="hcard" href="https://s.shopee.vn/1Li7W631ri" target="_blank" rel="noopener"><img src="https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mw2eai7nk9hs30" alt="Đèn lồng cầu điện xoay 360 chữ nổi"><span class="htag">Rực rỡ đón Tết</span><span class="hinfo"><span class="hname">Đèn lồng cầu điện xoay 360 chữ nổi</span><span class="hprice">₫195.000</span></span></a><a class="hcard" href="https://s.shopee.vn/7pvY7wqtnu" target="_blank" rel="noopener"><img src="https://down-vn.img.susercontent.com/file/sg-11134253-824gu-meisksy93zlu14" alt="Bánh đậu xanh Hòa An hộp 1kg"><span class="htag">Bán chạy</span><span class="hinfo"><span class="hname">Bánh đậu xanh Hòa An hộp 1kg</span><span class="hprice">₫200.000</span></span></a><a class="hcard big" href="https://s.shopee.vn/3g62INu98C" target="_blank" rel="noopener"><img src="https://down-vn.img.susercontent.com/file/vn-11134201-81ztc-mw1kn5a8aj9t6b" alt="Set tự làm cây mai/đào kẽm nhung"><span class="htag">Tự tay trang trí</span><span class="hinfo"><span class="hname">Set tự làm cây mai/đào kẽm nhung</span><span class="hprice">₫189.000</span></span></a><a class="hcard big" href="https://s.shopee.vn/2LabYCDRUs" target="_blank" rel="noopener"><img src="https://cf.shopee.vn/file/39b2577e4deab3e882470ed1f8a7087c" alt="Cặp đèn thờ hoa sen LED vàng 20cm"><span class="htag">Trang nghiêm</span><span class="hinfo"><span class="hname">Cặp đèn thờ hoa sen LED vàng 20cm</span><span class="hprice">₫465.000/cặp</span></span></a></div>
  </div>
 </section>
 <main id="products">
